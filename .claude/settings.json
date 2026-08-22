@@ -1,0 +1,11 @@
+{
+  "permissions": {
+    "allow": [
+      "mcp__6d3a7c2c-1ffd-45be-a7c7-ed050eaea840__search_files",
+      "mcp__6d3a7c2c-1ffd-45be-a7c7-ed050eaea840__read_file_content",
+      "mcp__6d3a7c2c-1ffd-45be-a7c7-ed050eaea840__download_file_content",
+      "mcp__6d3a7c2c-1ffd-45be-a7c7-ed050eaea840__get_file_metadata",
+      "mcp__6d3a7c2c-1ffd-45be-a7c7-ed050eaea840__list_recent_files"
+    ]
+  }
+}
